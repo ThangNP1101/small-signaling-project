@@ -1,3 +1,3 @@
-module Sigaling
+module Signaling
 
 go 1.26.5
